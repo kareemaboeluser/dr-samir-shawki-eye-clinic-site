@@ -46,7 +46,7 @@ export function App() {
             <li><span>قائمة الخدمات</span><span className="no">غير منشورة</span></li>
             <li><span>الأسعار</span><span className="no">غير منشورة</span></li>
           </ul>
-          <p className="hint">هذه الصفحة لا تخترع ما لم تنشره العيادة. المنشور منها هو الاسم والتخصص والعنوان والهاتف والبريد.</p>
+          <p className="hint">هذه الصفحة لا تنشر إلا ما نشرته العيادة: الاسم والتخصص والعنوان والهاتف والبريد.</p>
         </div>
       </section>
 
