@@ -29,7 +29,7 @@ export function App() {
         </div>
       </section>
 
-      <section className="band">
+      <section className="band flip">
         <div className="wrap">
           <h2>التواصل</h2>
           <a className="big" href="tel:+201556638552"><span className="lat">0155 663 8552</span></a>
