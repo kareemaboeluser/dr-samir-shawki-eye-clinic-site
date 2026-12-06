@@ -20,7 +20,7 @@ ul{list-style:none}
 .lat{direction:ltr;unicode-bidi:isolate;display:inline-block}
 .nowrap{white-space:nowrap}
 
-.wrap{max-width:820px;margin:0 auto;padding:0 var(--pad)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 var(--pad)}
 
 .top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:16px var(--pad);border-bottom:1px solid var(--ink);font-size:12.5px;letter-spacing:.01em}
 .top .mark{font-weight:600}
