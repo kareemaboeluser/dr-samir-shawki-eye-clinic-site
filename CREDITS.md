@@ -18,7 +18,8 @@ service list, no hours and no prices, and says on its face that they are unpubli
 None. The clinic publishes no photograph of its own and no third-party image is used.
 
 ## Typefaces
-Reem Kufi 600 (SIL OFL 1.1) — display. Cairo 400/600 (SIL OFL 1.1) — text. Self-hosted.
+Cairo 400/600 (SIL OFL 1.1) — one family, two weights, self-hosted. The display sizes are the page's
+structure, in the way a Snellen chart is: each line smaller than the one above it.
 
 ## Not printed
 No prices, no statistics, no reviews, no qualifications beyond the clinic's own "since 2000".
